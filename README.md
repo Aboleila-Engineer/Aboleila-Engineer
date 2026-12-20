@@ -1,45 +1,37 @@
-# Saad Fakry
+# Hi, I'm Saad Fakry 👋
 
-Computer Science student at Badr University in Asyut, Egypt. Expected graduation: 2028.
+**Full-Stack Developer in the making** — Computer Science student (Class of 2028) from Egypt, building real projects with Java, Spring Boot, and Angular.
 
-I build Java and Spring Boot REST APIs and browser interfaces. My project work includes request validation, structured error responses, JPA relationships, response DTOs and API integration tests.
+I learn by building: REST APIs with proper validation and security, full-stack apps with a real frontend and database, and automated tests to prove they work.
 
-## Selected projects
+## 🛠️ Tech Stack
 
-### User Management API
-Java 17, Spring Boot, Spring Data JPA, JUnit 5 and MockMvc.
+- **Backend:** Java 17, Spring Boot, Spring Security, Spring Data JPA, REST APIs, JWT
+- **Frontend:** Angular, TypeScript, HTML, CSS, JavaScript
+- **Database:** MySQL, SQL Server, SQL
+- **Testing:** JUnit 5, MockMvc, Selenium WebDriver
+- **Tools:** Maven, Git, GitHub, IntelliJ IDEA
 
-User-record CRUD with unique usernames, BCrypt password hashing, validated requests and safe response DTOs. Includes a local browser demo and H2 integration tests.
+## 🚀 Featured Projects
 
-https://github.com/Aboleila-Engineer/spring-boot-user-management-api
+### 🧾 [POS System — Full Stack](https://github.com/Aboleila-Engineer/POS-System-FullStack)
+A full-stack point-of-sale web app for a shop or restaurant. Cashiers log in with JWT, manage products, build orders by name or barcode, save invoices, and browse order history.
+`Java` `Spring Boot` `Spring Security` `JWT` `Angular` `MySQL`
 
-### Task Management API
-Java 17, Spring Boot, Spring Data JPA, JUnit 5 and MockMvc.
+### 👤 [User Management API](https://github.com/Aboleila-Engineer/spring-boot-user-management-api)
+REST API for user management with unique usernames, BCrypt password hashing, validated requests, safe response DTOs, and H2 integration tests.
+`Java 17` `Spring Boot` `Spring Data JPA` `JUnit 5` `MockMvc`
 
-Task creation, editing, completion tracking and optional user assignment through a many-to-one relationship. Includes a local browser demo and H2 integration tests.
+### ✅ [Task Management API](https://github.com/Aboleila-Engineer/spring-boot-task-management-api)
+REST API for task management with completion tracking and user assignment through a many-to-one relationship, plus integration tests.
+`Java 17` `Spring Boot` `Spring Data JPA` `JUnit 5` `MockMvc`
 
-https://github.com/Aboleila-Engineer/spring-boot-task-management-api
+## 🌱 Currently
 
-Both APIs run locally. MySQL and SQL Server configurations are included; database-specific connectivity still needs testing. The user API hashes passwords but is not a complete authentication system.
+- Building a hotel & chalet booking system (Spring Boot + JWT + Angular)
+- Practicing data structures & algorithms daily
+- Learning test automation with Selenium
 
-### Patient Management Frontend
-HTML, CSS and JavaScript. A browser-based patient-record demo with add, list, search and delete features. Uses in-memory data, with no backend or persistent database.
+## 📫 Connect with me
 
-https://github.com/Aboleila-Engineer/Hospital-Management-System
-
-### Healthcare Gap Analysis
-Excel and Power BI analysis of healthcare indicators across Egyptian governorates.
-
-https://github.com/Aboleila-Engineer/Health-Care-Gap-Dashboard
-
-## Technical focus
-- Java, Spring Boot, Spring Web and Spring Data JPA
-- REST APIs, SQL, request validation and layered architecture
-- JUnit 5, MockMvc, Maven, Git and GitHub
-- HTML, CSS and JavaScript
-- Data-analysis training with Python, Pandas, NumPy, Excel and Power BI
-
-## Contact
-LinkedIn: https://www.linkedin.com/in/saad-aboleila1999/
-
-Email: saadfakrysaad@gmail.com
+- LinkedIn: [Saad Fakry](https://www.linkedin.com/in/saad-aboleila1999/)
